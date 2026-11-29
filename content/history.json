@@ -57,5 +57,16 @@
       "gappu"
     ],
     "idea": "kite-in-tree"
+  },
+  {
+    "date": "2026-11-29",
+    "story_no": 7,
+    "title": "Counting Stars",
+    "moral": "courage",
+    "cast": [
+      "anya",
+      "veera"
+    ],
+    "idea": "star-counting"
   }
 ]

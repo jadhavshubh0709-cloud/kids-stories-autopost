@@ -1,0 +1,604 @@
+{
+  "story": {
+    "plan": {
+      "feeling": "being scared of the dark",
+      "wish_or_worry": "Anya is worried that the dark night outside is spooky",
+      "quirk": "whispers a counting rhyme to build her courage",
+      "turning_point": "Anya chooses to step outside into the night to see what Veera wants to show her",
+      "repeat_line": "One step, two step, brave shoe!"
+    },
+    "title": "Counting Stars",
+    "cast": [
+      "anya",
+      "veera"
+    ],
+    "moral_line": "Brave hearts shine bright!",
+    "question": "Is your little one afraid of the dark at bedtime?",
+    "music": "gentle",
+    "caption": "Anya is scared of the dark night outside, but superhero Veera has a surprise ✨\n\nIs your little one afraid of the dark at bedtime?\n\nA new story every day ✨ Follow @kahani.time.kids\n\n#parenting #bedtimestory #moralstories #indianparents #courage #kidsanimation #kahani #kahanitimekids",
+    "scenes": [
+      {
+        "bg": "home",
+        "narration": "Night falls softly outside, but little Anya shrinks away from the dark window with a frown.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "anya",
+            "text": "Dark is scary!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Anya hugs her knees tight inside the room. Outside looks far too shadowy and quiet.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "anya",
+            "text": "I stay inside!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Veera steps into the room with her hero cape and a warm, comforting smile for Anya.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "idle",
+            "mood": "sad"
+          },
+          {
+            "who": "veera",
+            "place": "centre_right",
+            "action": "hero",
+            "mood": "smile"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Come with me!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Veera gentle stretches out her hand toward Anya to show her something magical outside.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Look outside!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "night",
+        "narration": "Anya tiptoes outside into the quiet night, whispering her tiny magic rhyme to feel brave.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "walk",
+            "walk_to": "centre_left",
+            "mood": "sad"
+          },
+          {
+            "who": "veera",
+            "place": "centre_right",
+            "action": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "anya",
+            "text": "One step, two step!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "night",
+        "narration": "Anya takes another small step onto the soft grass, holding onto Veera's hand firmly.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "walk",
+            "walk_to": "centre",
+            "mood": "smile"
+          },
+          {
+            "who": "veera",
+            "place": "centre_right",
+            "action": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "anya",
+            "text": "Brave shoe!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "night",
+        "narration": "Veera points high up into the deep blue sky where tiny silver lights shine brightly.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "veera",
+            "place": "centre_right",
+            "action": "point",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veera",
+            "text": "See the moon!"
+          }
+        ],
+        "sparkle": true
+      },
+      {
+        "bg": "night",
+        "narration": "Anya gazes up in total wonder and starts pointing at every glowing, twinkling star.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "point",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "place": "centre_right",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "anya",
+            "text": "One, two, three!"
+          }
+        ],
+        "sparkle": true
+      },
+      {
+        "bg": "night",
+        "narration": "Anya hops happily under the night sky. The dark is not scary at all, it is glowing!",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "place": "centre_right",
+            "action": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "anya",
+            "text": "So many lights!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "night",
+        "narration": "Anya giggles warmly with Veera. Going outside took just a little brave step.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "place": "centre_right",
+            "action": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "place": "sky",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "anya",
+            "text": "Night is pretty!"
+          }
+        ],
+        "sparkle": true
+      }
+    ],
+    "story_no": 7,
+    "moral": "courage"
+  },
+  "cartoon": {
+    "title": "Counting Stars",
+    "story_no": 7,
+    "cast": [
+      "anya",
+      "veera"
+    ],
+    "scenes": [
+      {
+        "type": "title",
+        "bg": "park",
+        "dur": 3.0
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 9.31,
+        "text": "Night falls softly outside, but little Anya shrinks away from the dark window with a frown.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 540,
+            "act": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "Dark is scary!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 8.03,
+        "text": "Anya hugs her knees tight inside the room. Outside looks far too shadowy and quiet.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 540,
+            "act": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "I stay inside!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 8.17,
+        "text": "Veera steps into the room with her hero cape and a warm, comforting smile for Anya.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "idle",
+            "mood": "sad"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "hero",
+            "mood": "smile"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "Come with me!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 7.95,
+        "text": "Veera gentle stretches out her hand toward Anya to show her something magical outside.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "Look outside!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "night",
+        "dur": 8.09,
+        "text": "Anya tiptoes outside into the quiet night, whispering her tiny magic rhyme to feel brave.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "walk",
+            "mood": "sad",
+            "from_x": 210,
+            "to_x": 310,
+            "face": "right"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "One step, two step!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "night",
+        "dur": 7.63,
+        "text": "Anya takes another small step onto the soft grass, holding onto Veera's hand firmly.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "walk",
+            "mood": "smile",
+            "from_x": 210,
+            "to_x": 310,
+            "face": "right"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "Brave shoe!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "night",
+        "dur": 8.21,
+        "text": "Veera points high up into the deep blue sky where tiny silver lights shine brightly.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "point",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "See the moon!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "night",
+        "dur": 8.19,
+        "text": "Anya gazes up in total wonder and starts pointing at every glowing, twinkling star.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "point",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "One, two, three!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "night",
+        "dur": 10.78,
+        "text": "Anya hops happily under the night sky. The dark is not scary at all, it is glowing!",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "So many lights!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "night",
+        "dur": 4.34,
+        "text": "Anya giggles warmly with Veera. Going outside took just a little brave step.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Night is pretty!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "moral",
+        "bg": "park",
+        "dur": 4.98,
+        "text": "Brave hearts shine bright!",
+        "question": "Is your little one afraid of the dark at bedtime?"
+      }
+    ]
+  }
+}

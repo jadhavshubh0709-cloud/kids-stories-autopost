@@ -1,0 +1,688 @@
+{
+  "story": {
+    "plan": {
+      "feeling": "feeling shy and left out on the first day of school",
+      "wish_or_worry": "worrying that she will not make any friends",
+      "quirk": "tugs her bag straps and whispers 'Tug-tug, hold on tight!' whenever she feels nervous",
+      "turning_point": "Meera remembers how scary her first day was and walks over to share her book",
+      "repeat_line": "Tug-tug, hold on tight!"
+    },
+    "title": "The New Girl",
+    "cast": [
+      "anya",
+      "meera"
+    ],
+    "moral_line": "Make new friends feel welcome!",
+    "question": "How did your child feel on their very first day of school?",
+    "music": "gentle",
+    "caption": "Anya feels so shy on her first day at a new school... until Meera notices her! 🎒✨\n\nHow did your child feel on their very first day of school?\n\nA new story every day ✨ Follow @kahani.time.kids\n\n#kahani time #parentingindia #moralstories #indiankids #storiesforchildren #preschooler #bedtimestories #kahanitimekids",
+    "scenes": [
+      {
+        "bg": "school",
+        "narration": "It was Anya's very first day at her new school, and she stood all by herself.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre",
+            "action": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "anya",
+            "text": "Tug-tug, hold on tight!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "school",
+        "narration": "Anya walked into the bright classroom, clutching her school bag tightly with nervous hands.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "walk",
+            "mood": "sad",
+            "walk_to": "centre_left"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "anya",
+            "text": "So many new faces!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "school",
+        "narration": "Meera sat reading at the table, while Anya looked down at her shoes, feeling very small.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "place": "right",
+            "action": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "anya",
+            "text": "I feel so small."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "school",
+        "narration": "Anya stood quietly in the corner, looking at her shoes and tugging her bag straps.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "place": "right",
+            "action": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "anya",
+            "text": "Tug-tug, hold on tight!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "school",
+        "narration": "Meera looked up from her table and noticed quiet Anya standing alone by the wall.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "right",
+            "action": "point",
+            "mood": "surprised"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "She has no friends?"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "school",
+        "narration": "Meera remembered her own scary first day, when she had also felt shy and wanted a friend.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "right",
+            "action": "idle",
+            "mood": "sad"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "I remember that feeling!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "school",
+        "narration": "Meera picked up her colorful storybook and walked straight over to where Anya stood.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "right",
+            "action": "walk",
+            "mood": "smile",
+            "walk_to": "centre"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Hello new friend!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "school",
+        "narration": "Meera gave a warm wave and held out her storybook with a big, gentle smile.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "wave",
+            "mood": "happy"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "idle",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Want to read together?"
+          }
+        ],
+        "sparkle": true
+      },
+      {
+        "bg": "school",
+        "narration": "Anya finally let go of her bag straps and smiled her very first smile of the day.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "bounce",
+            "mood": "smile"
+          },
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "anya",
+            "text": "Yes, I would love to!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "school",
+        "narration": "By lunchtime, Anya and Meera were jumping for joy, happily reading as best friends.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "centre_left",
+            "action": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "meera",
+            "place": "centre_right",
+            "action": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "place": "sky",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Best friends now!"
+          }
+        ],
+        "sparkle": true
+      }
+    ],
+    "story_no": 8,
+    "moral": "helping someone who is new"
+  },
+  "cartoon": {
+    "title": "The New Girl",
+    "story_no": 8,
+    "cast": [
+      "anya",
+      "meera"
+    ],
+    "scenes": [
+      {
+        "type": "title",
+        "bg": "park",
+        "dur": 3.0
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 9.15,
+        "text": "It was Anya's very first day at her new school, and she stood all by herself.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 540,
+            "act": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "Tug-tug, hold on tight!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 8.97,
+        "text": "Anya walked into the bright classroom, clutching her school bag tightly with nervous hands.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 540,
+            "act": "walk",
+            "mood": "sad",
+            "from_x": 260,
+            "to_x": 540,
+            "face": "right"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "So many new faces!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 6.63,
+        "text": "Meera sat reading at the table, while Anya looked down at her shoes, feeling very small.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "x": 770,
+            "act": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "I feel so small.",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 9.74,
+        "text": "Anya stood quietly in the corner, looking at her shoes and tugging her bag straps.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "x": 770,
+            "act": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Tug-tug, hold on tight!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 8.17,
+        "text": "Meera looked up from her table and noticed quiet Anya standing alone by the wall.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "x": 770,
+            "act": "point",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "She has no friends?",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 8.4,
+        "text": "Meera remembered her own scary first day, when she had also felt shy and wanted a friend.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "x": 770,
+            "act": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "I remember that feeling!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 7.32,
+        "text": "Meera picked up her colorful storybook and walked straight over to where Anya stood.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "idle",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "x": 770,
+            "act": "walk",
+            "mood": "smile",
+            "from_x": 870,
+            "to_x": 770,
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Hello new friend!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 7.24,
+        "text": "Meera gave a warm wave and held out her storybook with a big, gentle smile.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "meera",
+            "x": 770,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Want to read together?",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 7.84,
+        "text": "Anya finally let go of her bag straps and smiled her very first smile of the day.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "bounce",
+            "mood": "smile"
+          },
+          {
+            "who": "meera",
+            "x": 770,
+            "act": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Yes, I would love to!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 7.99,
+        "text": "By lunchtime, Anya and Meera were jumping for joy, happily reading as best friends.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 310,
+            "act": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "meera",
+            "x": 770,
+            "act": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Best friends now!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "moral",
+        "bg": "park",
+        "dur": 4.5,
+        "text": "Make new friends feel welcome!",
+        "question": "How did your child feel on their very first day of school?"
+      }
+    ]
+  }
+}

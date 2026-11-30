@@ -68,5 +68,16 @@
       "veera"
     ],
     "idea": "star-counting"
+  },
+  {
+    "date": "2026-11-30",
+    "story_no": 8,
+    "title": "The New Girl",
+    "moral": "helping someone who is new",
+    "cast": [
+      "anya",
+      "meera"
+    ],
+    "idea": "new-girl"
   }
 ]

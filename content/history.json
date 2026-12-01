@@ -79,5 +79,16 @@
       "meera"
     ],
     "idea": "new-girl"
+  },
+  {
+    "date": "2026-12-01",
+    "story_no": 9,
+    "title": "Thank You, Mango Tree",
+    "moral": "gratitude",
+    "cast": [
+      "bandu",
+      "chiku"
+    ],
+    "idea": "thank-you-tree"
   }
 ]

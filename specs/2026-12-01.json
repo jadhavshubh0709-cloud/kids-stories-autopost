@@ -1,0 +1,750 @@
+{
+  "story": {
+    "plan": {
+      "feeling": "taking good things for granted without showing appreciation",
+      "wish_or_worry": "Bandu loves eating mangoes but never thinks about where they come from",
+      "quirk": "always says yum yum yum three times after every bite",
+      "turning_point": "Bandu decides to water the tree and say thank you every morning",
+      "repeat_line": "Yum, yum, yum!"
+    },
+    "title": "Thank You, Mango Tree",
+    "cast": [
+      "bandu",
+      "chiku"
+    ],
+    "moral_line": "Always say thank you!",
+    "question": "How do you teach your little one to show gratitude every day?",
+    "music": "playful",
+    "caption": "A sweet lesson on gratitude in the jungle! 🥭✨\n\nHow do you teach your little one to say thank you for nature and kindness?\n\nA new story every day ✨ Follow @kahani.time.kids\n\n#kahani #kidsstories #moralstories #parentingindia #storytime #indianschools #bedtimestories #kahanitimekids",
+    "scenes": [
+      {
+        "bg": "jungle",
+        "narration": "Every morning in the bright jungle, Bandu the cheeky monkey eats juicy mangoes.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_right"
+          },
+          {
+            "kind": "mango",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Yum, yum, yum!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "jungle",
+        "narration": "Bandu happily eats another sweet mango right under the tree.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_right"
+          },
+          {
+            "kind": "mango",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Yum, yum, yum!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "jungle",
+        "narration": "Chiku the bunny hops over and watches Bandu finish his delicious fruit.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "left",
+            "action": "idle",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "place": "centre",
+            "action": "bounce",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_right"
+          }
+        ],
+        "say": [
+          {
+            "who": "chiku",
+            "text": "Hello Bandu!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "jungle",
+        "narration": "Chiku asks Bandu if he ever said thank you to the big tree.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "left",
+            "action": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "chiku",
+            "place": "centre",
+            "action": "point",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_right"
+          }
+        ],
+        "say": [
+          {
+            "who": "chiku",
+            "text": "Did you say thanks?"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "jungle",
+        "narration": "Bandu scratches his head in surprise and feels very confused.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "chiku",
+            "place": "right",
+            "action": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Thank a tree?"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "jungle",
+        "narration": "Bandu wonders why anyone would say thank you to a leafy tree.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre",
+            "action": "point",
+            "mood": "surprised"
+          },
+          {
+            "who": "chiku",
+            "place": "right",
+            "action": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Why thank it?"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "jungle",
+        "narration": "Chiku explains that the tree gives cool shade and juicy mangoes every single day.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "left",
+            "action": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "chiku",
+            "place": "centre",
+            "action": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_right"
+          }
+        ],
+        "say": [
+          {
+            "who": "chiku",
+            "text": "It gives sweet mangoes!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "jungle",
+        "narration": "Bandu brings a small flower pot filled with fresh water for the tree.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre",
+            "action": "walk",
+            "mood": "happy",
+            "walk_to": "centre_right"
+          },
+          {
+            "who": "chiku",
+            "place": "left",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "flower_pot",
+            "state": "fresh",
+            "place": "ground_right"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Here is water!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "jungle",
+        "narration": "Now every morning, Bandu waves and thanks the big tree with love.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "wave",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "place": "left",
+            "action": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_right"
+          },
+          {
+            "kind": "heart",
+            "place": "ground_right",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Thank you, tree!"
+          }
+        ],
+        "sparkle": true
+      },
+      {
+        "bg": "jungle",
+        "narration": "Bandu eats a sweet mango, and today it tastes even sweeter.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "place": "centre_right",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_right"
+          },
+          {
+            "kind": "mango",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Yum, yum, yum!"
+          }
+        ],
+        "sparkle": true
+      }
+    ],
+    "story_no": 9,
+    "moral": "gratitude"
+  },
+  "cartoon": {
+    "title": "Thank You, Mango Tree",
+    "story_no": 9,
+    "cast": [
+      "bandu",
+      "chiku"
+    ],
+    "scenes": [
+      {
+        "type": "title",
+        "bg": "park",
+        "dur": 3.0
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 8.61,
+        "text": "Every morning in the bright jungle, Bandu the cheeky monkey eats juicy mangoes.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 540,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          },
+          {
+            "kind": "mango",
+            "x": 540,
+            "y": 1380,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Yum, yum, yum!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 6.46,
+        "text": "Bandu happily eats another sweet mango right under the tree.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 540,
+            "act": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          },
+          {
+            "kind": "mango",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Yum, yum, yum!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 6.81,
+        "text": "Chiku the bunny hops over and watches Bandu finish his delicious fruit.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "idle",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "bounce",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Hello Bandu!",
+            "at": 0.3,
+            "who": "chiku"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 6.28,
+        "text": "Chiku asks Bandu if he ever said thank you to the big tree.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "point",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Did you say thanks?",
+            "at": 0.3,
+            "who": "chiku"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 6.53,
+        "text": "Bandu scratches his head in surprise and feels very confused.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Thank a tree?",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 5.78,
+        "text": "Bandu wonders why anyone would say thank you to a leafy tree.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "point",
+            "mood": "surprised"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Why thank it?",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 8.2,
+        "text": "Chiku explains that the tree gives cool shade and juicy mangoes every single day.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "It gives sweet mangoes!",
+            "at": 0.3,
+            "who": "chiku"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 6.25,
+        "text": "Bandu brings a small flower pot filled with fresh water for the tree.",
+        "chars": [
+          {
+            "who": "chiku",
+            "x": 310,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "bandu",
+            "x": 770,
+            "act": "walk",
+            "mood": "happy",
+            "from_x": 870,
+            "to_x": 770,
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "flower_pot",
+            "x": 930,
+            "y": 1340,
+            "layer": "front",
+            "state": "fresh"
+          }
+        ],
+        "say": [
+          {
+            "text": "Here is water!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 6.87,
+        "text": "Now every morning, Bandu waves and thanks the big tree with love.",
+        "chars": [
+          {
+            "who": "chiku",
+            "x": 310,
+            "act": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "bandu",
+            "x": 770,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          },
+          {
+            "kind": "heart",
+            "x": 930,
+            "y": 1340,
+            "layer": "front",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Thank you, tree!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "jungle",
+        "dur": 7.78,
+        "text": "Bandu eats a sweet mango, and today it tastes even sweeter.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          },
+          {
+            "kind": "mango",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Yum, yum, yum!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "moral",
+        "bg": "park",
+        "dur": 4.5,
+        "text": "Always say thank you!",
+        "question": "How do you teach your little one to show gratitude every day?"
+      }
+    ]
+  }
+}

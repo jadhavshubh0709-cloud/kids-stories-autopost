@@ -1,0 +1,612 @@
+{
+  "story": {
+    "plan": {
+      "feeling": "wanting something RIGHT NOW",
+      "wish_or_worry": "wants the bouncing ball immediately",
+      "quirk": "wiggles fingers when excited",
+      "turning_point": "walks back to give the ball and say sorry",
+      "repeat_line": "Mine, mine, all mine!"
+    },
+    "title": "Veera Says Sorry",
+    "cast": [
+      "veera",
+      "veer"
+    ],
+    "moral_line": "Sorry makes things better!",
+    "question": "Has your little one ever grabbed a toy in a hurry?",
+    "music": "playful",
+    "caption": "Mine, mine, all mine! 🎾\n\nHas your little one ever grabbed a toy in a hurry?\n\nA new story every day ✨ Follow @kahani.time.kids\n\n#kahanitimekids #toddlermorals #indianparents #bedtimestories #sharingiscaring #kidsanimation #parentingdiaries #moralstories",
+    "scenes": [
+      {
+        "bg": "park",
+        "narration": "Veer bounces his bright red ball on the green grass. Bounce, bounce, goes the ball!",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_centre",
+            "motion": "hop"
+          }
+        ],
+        "say": [
+          {
+            "who": "veer",
+            "text": "Catch my ball!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Veer laughs and bounces the ball again, happy in the sunny park.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre_left",
+            "action": "bounce",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_centre",
+            "motion": "hop"
+          }
+        ],
+        "say": [
+          {
+            "who": "veer",
+            "text": "So much fun!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Veera wants the red ball right now. She runs over with a big wiggle of her fingers!",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "left",
+            "action": "walk",
+            "mood": "happy",
+            "walk_to": "centre"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Mine, mine, all mine!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Before Veer can blink, Veera snatches the ball and runs away fast!",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "walk",
+            "mood": "smile",
+            "walk_to": "right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_right"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Got the ball!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Veer sits down on the grass, feeling very sad. His cape droops low.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veer",
+            "text": "My red ball..."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Veer looks down at his boots, wishing he could play again.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre",
+            "action": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veer",
+            "text": "I miss my ball."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Veera looks back at Veer. Her tummy feels funny and heavy inside.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "right",
+            "action": "idle",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_right"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Oh no..."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Veera turns around and walks slowly back to Veer with the red ball.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "right",
+            "action": "walk",
+            "mood": "smile",
+            "walk_to": "centre_right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Here you go."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Veera gives the ball back and says softly, I am sorry, Veer.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre_right",
+            "action": "wave",
+            "mood": "smile"
+          },
+          {
+            "who": "veer",
+            "place": "centre_left",
+            "action": "idle",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "I am sorry, Veer."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Veer smiles big. They roll the ball together because playing is much more fun!",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre_left",
+            "action": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "place": "centre_right",
+            "action": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_centre",
+            "motion": "bob"
+          }
+        ],
+        "say": [
+          {
+            "who": "veer",
+            "text": "Yay, together!"
+          }
+        ],
+        "sparkle": true
+      }
+    ],
+    "story_no": 10,
+    "moral": "saying sorry"
+  },
+  "cartoon": {
+    "title": "Veera Says Sorry",
+    "story_no": 10,
+    "cast": [
+      "veera",
+      "veer"
+    ],
+    "scenes": [
+      {
+        "type": "title",
+        "bg": "park",
+        "dur": 3.0
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 9.42,
+        "text": "Veer bounces his bright red ball on the green grass. Bounce, bounce, goes the ball!",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 540,
+            "y": 1380,
+            "layer": "front",
+            "anim": "hop"
+          }
+        ],
+        "say": [
+          {
+            "text": "Catch my ball!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 7.08,
+        "text": "Veer laughs and bounces the ball again, happy in the sunny park.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "bounce",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 540,
+            "y": 1380,
+            "layer": "front",
+            "anim": "hop"
+          }
+        ],
+        "say": [
+          {
+            "text": "So much fun!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 8.6,
+        "text": "Veera wants the red ball right now. She runs over with a big wiggle of her fingers!",
+        "chars": [
+          {
+            "who": "veera",
+            "x": 540,
+            "act": "walk",
+            "mood": "happy",
+            "from_x": 260,
+            "to_x": 540,
+            "face": "right"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "Mine, mine, all mine!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 7.51,
+        "text": "Before Veer can blink, Veera snatches the ball and runs away fast!",
+        "chars": [
+          {
+            "who": "veera",
+            "x": 540,
+            "act": "walk",
+            "mood": "smile",
+            "from_x": 260,
+            "to_x": 540,
+            "face": "right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Got the ball!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 8.69,
+        "text": "Veer sits down on the grass, feeling very sad. His cape droops low.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "My red ball...",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 6.11,
+        "text": "Veer looks down at his boots, wishing he could play again.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "I miss my ball.",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 7.23,
+        "text": "Veera looks back at Veer. Her tummy feels funny and heavy inside.",
+        "chars": [
+          {
+            "who": "veera",
+            "x": 540,
+            "act": "idle",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Oh no...",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 7.07,
+        "text": "Veera turns around and walks slowly back to Veer with the red ball.",
+        "chars": [
+          {
+            "who": "veera",
+            "x": 540,
+            "act": "walk",
+            "mood": "smile",
+            "from_x": 820,
+            "to_x": 540,
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 540,
+            "y": 1380,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Here you go.",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 6.83,
+        "text": "Veera gives the ball back and says softly, I am sorry, Veer.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 310,
+            "act": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "wave",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 540,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "I am sorry, Veer.",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 8.07,
+        "text": "Veer smiles big. They roll the ball together because playing is much more fun!",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 310,
+            "act": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 540,
+            "y": 1340,
+            "layer": "front",
+            "anim": "bob"
+          }
+        ],
+        "say": [
+          {
+            "text": "Yay, together!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "moral",
+        "bg": "park",
+        "dur": 4.95,
+        "text": "Sorry makes things better!",
+        "question": "Has your little one ever grabbed a toy in a hurry?"
+      }
+    ]
+  }
+}

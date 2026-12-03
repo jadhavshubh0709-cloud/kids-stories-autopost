@@ -101,5 +101,16 @@
       "veer"
     ],
     "idea": "sorry-ball"
+  },
+  {
+    "date": "2026-12-03",
+    "story_no": 11,
+    "title": "Chiku Learns to Listen",
+    "moral": "listening carefully",
+    "cast": [
+      "chiku",
+      "tara"
+    ],
+    "idea": "chiku-listens"
   }
 ]

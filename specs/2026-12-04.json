@@ -1,0 +1,740 @@
+{
+  "story": {
+    "plan": {
+      "feeling": "torn between exciting new fun and keeping a promise",
+      "wish_or_worry": "wants to fly a kite but worries about letting her friend down",
+      "quirk": "counts her superhero jumps everywhere she goes",
+      "turning_point": "remembers her promise to Chiku and chooses her friend over the kite",
+      "repeat_line": "A promise is a superhero promise!"
+    },
+    "title": "Veera's Promise",
+    "cast": [
+      "veera",
+      "chiku"
+    ],
+    "moral_line": "Always keep your promise!",
+    "question": "How do you help your child remember to keep small promises?",
+    "music": "playful",
+    "caption": "Veera makes a pinky-promise to Chiku, but a bright kite almost distacts her! 🪁✨\n\nHow do you help your little one keep their promises?\n\nA new story every day ✨ Follow @kahani.time.kids\n\n#parenting #moralstories #indianparents #kidsstories #earlylearning #characterbuilding #veeraspromise #kahanitimekids",
+    "scenes": [
+      {
+        "bg": "village",
+        "narration": "Veera loved superhero jumps, but today she had big homework to finish first.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "chiku",
+            "place": "right",
+            "action": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Homework first, Chiku!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "village",
+        "narration": "Veera patted Chiku's ears softly. She promised to play ball right after her reading.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "hero",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "place": "right",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "A superhero promise!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "village",
+        "narration": "Homework done! Veera closed her book with a big joyful laugh.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "place": "right",
+            "action": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Homework is finished!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "village",
+        "narration": "Just then, a bright red kite fluttered up into the blue sky.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "point",
+            "mood": "surprised"
+          },
+          {
+            "who": "chiku",
+            "place": "right",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Look at that kite!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "village",
+        "narration": "Veera really wanted to run and chase the high-flying kite.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "walk",
+            "mood": "happy",
+            "walk_to": "right"
+          },
+          {
+            "who": "chiku",
+            "place": "left",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "I want to fly!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "village",
+        "narration": "Then Veera stopped. She saw little Chiku waiting quietly by the mango tree.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "right",
+            "action": "idle",
+            "mood": "sad"
+          },
+          {
+            "who": "chiku",
+            "place": "left",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "A superhero promise!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "village",
+        "narration": "Veera picked up the shiny red ball and ran straight back to Chiku.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "right",
+            "action": "walk",
+            "mood": "smile",
+            "walk_to": "centre"
+          },
+          {
+            "who": "chiku",
+            "place": "left",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Here I am, Chiku!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "village",
+        "narration": "Veera stood tall in her cape. \"I promised we would play together!\"",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "hero",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "place": "left",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Superheroes keep promises!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "village",
+        "narration": "Chiku hopped high into the air with pure joy and nudged the ball.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "wave",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "place": "left",
+            "action": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_left",
+            "motion": "hop"
+          }
+        ],
+        "say": [
+          {
+            "who": "chiku",
+            "text": "Hop hop hop!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "village",
+        "narration": "A kept promise made Chiku feel so loved, and Veera smiled her happiest smile.",
+        "chars": [
+          {
+            "who": "veera",
+            "place": "centre",
+            "action": "smile",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "place": "centre_left",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "place": "sky",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "veera",
+            "text": "Best friends forever!"
+          }
+        ],
+        "sparkle": true
+      }
+    ],
+    "story_no": 12,
+    "moral": "keeping promises"
+  },
+  "cartoon": {
+    "title": "Veera's Promise",
+    "story_no": 12,
+    "cast": [
+      "veera",
+      "chiku"
+    ],
+    "scenes": [
+      {
+        "type": "title",
+        "bg": "park",
+        "dur": 3.0
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 8.95,
+        "text": "Veera loved superhero jumps, but today she had big homework to finish first.",
+        "chars": [
+          {
+            "who": "veera",
+            "x": 310,
+            "act": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Homework first, Chiku!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 7.8,
+        "text": "Veera patted Chiku's ears softly. She promised to play ball right after her reading.",
+        "chars": [
+          {
+            "who": "veera",
+            "x": 310,
+            "act": "hero",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "A superhero promise!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 6.84,
+        "text": "Homework done! Veera closed her book with a big joyful laugh.",
+        "chars": [
+          {
+            "who": "veera",
+            "x": 310,
+            "act": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Homework is finished!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 4.29,
+        "text": "Just then, a bright red kite fluttered up into the blue sky.",
+        "chars": [
+          {
+            "who": "veera",
+            "x": 310,
+            "act": "point",
+            "mood": "surprised"
+          },
+          {
+            "who": "chiku",
+            "x": 770,
+            "act": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Look at that kite!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 8.2,
+        "text": "Veera really wanted to run and chase the high-flying kite.",
+        "chars": [
+          {
+            "who": "chiku",
+            "x": 310,
+            "act": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "walk",
+            "mood": "happy",
+            "from_x": 870,
+            "to_x": 770,
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "I want to fly!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 7.38,
+        "text": "Then Veera stopped. She saw little Chiku waiting quietly by the mango tree.",
+        "chars": [
+          {
+            "who": "chiku",
+            "x": 310,
+            "act": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "tree_mango",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "A superhero promise!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 6.14,
+        "text": "Veera picked up the shiny red ball and ran straight back to Chiku.",
+        "chars": [
+          {
+            "who": "chiku",
+            "x": 310,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "walk",
+            "mood": "smile",
+            "from_x": 870,
+            "to_x": 770,
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 540,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Here I am, Chiku!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 5.88,
+        "text": "Veera stood tall in her cape. \"I promised we would play together!\"",
+        "chars": [
+          {
+            "who": "chiku",
+            "x": 310,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Superheroes keep promises!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 5.94,
+        "text": "Chiku hopped high into the air with pure joy and nudged the ball.",
+        "chars": [
+          {
+            "who": "chiku",
+            "x": 310,
+            "act": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 150,
+            "y": 1340,
+            "layer": "front",
+            "anim": "hop"
+          }
+        ],
+        "say": [
+          {
+            "text": "Hop hop hop!",
+            "at": 0.3,
+            "who": "chiku"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "village",
+        "dur": 7.93,
+        "text": "A kept promise made Chiku feel so loved, and Veera smiled her happiest smile.",
+        "chars": [
+          {
+            "who": "chiku",
+            "x": 310,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "veera",
+            "x": 770,
+            "act": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Best friends forever!",
+            "at": 0.3,
+            "who": "veera"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "moral",
+        "bg": "park",
+        "dur": 4.81,
+        "text": "Always keep your promise!",
+        "question": "How do you help your child remember to keep small promises?"
+      }
+    ]
+  }
+}

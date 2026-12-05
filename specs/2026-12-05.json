@@ -1,0 +1,564 @@
+{
+  "story": {
+    "plan": {
+      "feeling": "worrying about not having enough to buy a gift",
+      "wish_or_worry": "Veer wants to buy the biggest gift for Dadi's birthday",
+      "quirk": "strikes a superhero pose whenever he gets excited",
+      "turning_point": "Veer decides to make a drawing filled with love instead of buying something expensive",
+      "repeat_line": "Super Veer needs a super gift!"
+    },
+    "title": "The Best Gift",
+    "cast": [
+      "veer"
+    ],
+    "moral_line": "Love is the best gift!",
+    "question": "How does your little one love making homemade gifts for family?",
+    "music": "gentle",
+    "caption": "Veer wants to find the perfect gift for Dadi's birthday! 🎁❤️\n\nHow does your child like to show love on special days?\n\nA new story every day ✨ Follow @kahani.time.kids\n\n#storytime #kidsstories #moralstories #indianparents #parenting #toddlerlife #bedtimestories #kahanitimekids",
+    "scenes": [
+      {
+        "bg": "home",
+        "narration": "Tomorrow was Dadi's birthday. Superhero Veer wanted to give her the biggest and brightest gift in the world.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre",
+            "action": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veer",
+            "text": "Super Veer needs a gift!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Veer bounced with joy as he planned a big surprise. 'Super Veer needs a super gift!' he cheered loudly.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre",
+            "action": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veer",
+            "text": "Super Veer needs a gift!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Veer checked his little toy box for coins. But oh no, there was nothing inside at all!",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre_left",
+            "action": "point",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veer",
+            "text": "Oh no, it is empty!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Veer's red cape drooped low. How could he give Dadi a wonderful birthday present without any money?",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "who": "veer",
+            "text": "What can I give?"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Then Veer saw his drawing book on the table. A warm idea sparkled inside his head.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "left",
+            "action": "walk",
+            "mood": "smile",
+            "walk_to": "centre"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "veer",
+            "text": "I have an idea!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Veer picked up a red crayon and carefully drew a big, beautiful heart right on the page.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "veer",
+            "text": "I love you Dadi!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Next morning, Veer carefully placed his handmade gift inside a shiny box on the table.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre_left",
+            "action": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "gift",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "veer",
+            "text": "Happy Birthday Dadi!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Veer walked up proudly to give Dadi her surprise. 'Super Veer has a super gift!' he beamed.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre_left",
+            "action": "walk",
+            "mood": "smile",
+            "walk_to": "centre"
+          }
+        ],
+        "props": [
+          {
+            "kind": "gift",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "veer",
+            "text": "This is for you!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Dadi opened the box and saw the big red heart. She smiled and gave Veer a soft, warm hug.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre",
+            "action": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "veer",
+            "text": "Do you like it?"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Dadi kept Veer's drawing right on her special shelf. It was her favourite gift of all.",
+        "chars": [
+          {
+            "who": "veer",
+            "place": "centre",
+            "action": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "veer",
+            "text": "Love you Dadi!"
+          }
+        ],
+        "sparkle": true
+      }
+    ],
+    "story_no": 13,
+    "moral": "love is the best gift"
+  },
+  "cartoon": {
+    "title": "The Best Gift",
+    "story_no": 13,
+    "cast": [
+      "veer"
+    ],
+    "scenes": [
+      {
+        "type": "title",
+        "bg": "park",
+        "dur": 3.0
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 11.74,
+        "text": "Tomorrow was Dadi's birthday. Superhero Veer wanted to give her the biggest and brightest gift in the world.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "Super Veer needs a gift!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 9.67,
+        "text": "Veer bounced with joy as he planned a big surprise. 'Super Veer needs a super gift!' he cheered loudly.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "Super Veer needs a gift!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 10.51,
+        "text": "Veer checked his little toy box for coins. But oh no, there was nothing inside at all!",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "point",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "Oh no, it is empty!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 8.91,
+        "text": "Veer's red cape drooped low. How could he give Dadi a wonderful birthday present without any money?",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [],
+        "say": [
+          {
+            "text": "What can I give?",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 7.23,
+        "text": "Then Veer saw his drawing book on the table. A warm idea sparkled inside his head.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "walk",
+            "mood": "smile",
+            "from_x": 260,
+            "to_x": 540,
+            "face": "right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "I have an idea!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 11.23,
+        "text": "Veer picked up a red crayon and carefully drew a big, beautiful heart right on the page.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "I love you Dadi!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 5.47,
+        "text": "Next morning, Veer carefully placed his handmade gift inside a shiny box on the table.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "gift",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Happy Birthday Dadi!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 11.01,
+        "text": "Veer walked up proudly to give Dadi her surprise. 'Super Veer has a super gift!' he beamed.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "walk",
+            "mood": "smile",
+            "from_x": 260,
+            "to_x": 540,
+            "face": "right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "gift",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "This is for you!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 9.59,
+        "text": "Dadi opened the box and saw the big red heart. She smiled and gave Veer a soft, warm hug.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Do you like it?",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 7.53,
+        "text": "Dadi kept Veer's drawing right on her special shelf. It was her favourite gift of all.",
+        "chars": [
+          {
+            "who": "veer",
+            "x": 540,
+            "act": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "heart",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Love you Dadi!",
+            "at": 0.3,
+            "who": "veer"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "moral",
+        "bg": "park",
+        "dur": 4.66,
+        "text": "Love is the best gift!",
+        "question": "How does your little one love making homemade gifts for family?"
+      }
+    ]
+  }
+}

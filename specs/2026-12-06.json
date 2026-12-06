@@ -1,0 +1,746 @@
+{
+  "story": {
+    "plan": {
+      "feeling": "embarrassment after boasting",
+      "wish_or_worry": "Bandu wants everyone to see his grand kite flying tricks",
+      "quirk": "chants 'Swish, swoosh, look at me!' whenever he does a trick",
+      "turning_point": "Bandu quietly thanks Tara and asks her to fly the kite together",
+      "repeat_line": "Swish, swoosh, look at me!"
+    },
+    "title": "Bandu Shows Off",
+    "cast": [
+      "bandu",
+      "tara"
+    ],
+    "moral_line": "Don't show off, help out!",
+    "question": "Does your little one love showing off new tricks?",
+    "music": "playful",
+    "caption": "Bandu learns that sharing the string is more fun than showing off! 🪁✨\n\nHow do you help your child stay humble when they feel super proud?\n\nA new story every day ✨ Follow @kahani.time.kids\n\n#kahani #parenting #indianparents #toddlerlife #bedtimestories #moralstories #humble #kahanitimekids",
+    "scenes": [
+      {
+        "bg": "park",
+        "narration": "Bandu the monkey held a shiny red kite in the sunny park. He loved to chatter and show off his fast moves.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "hero",
+            "mood": "happy"
+          },
+          {
+            "who": "tara",
+            "place": "centre_right",
+            "action": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Look at my kite!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Bandu puffed his chest and hopped happily. He boasted, 'I am the best kite flyer in the whole park!'",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "tara",
+            "place": "right",
+            "action": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky",
+            "motion": "bob"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "I am the best!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Bandu tugged the string high and spun around in circles. 'Swish, swoosh, look at me!' he shouted happily.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre",
+            "action": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "tara",
+            "place": "right",
+            "action": "point",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky",
+            "motion": "sway"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Swish, swoosh, look!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "But as Bandu twirled faster and faster, the long string twisted into messy knots. Oops!",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre",
+            "action": "droop",
+            "mood": "surprised"
+          },
+          {
+            "who": "tara",
+            "place": "right",
+            "action": "walk",
+            "mood": "sad",
+            "walk_to": "centre_right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky",
+            "motion": "bob"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Oops! Oh no!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "The red kite swooped down from above and landed softly on the ground.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "droop",
+            "mood": "cross"
+          },
+          {
+            "who": "tara",
+            "place": "centre_right",
+            "action": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "My kite fell!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Bandu looked at the fallen kite. He felt silly and very cross with himself.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "left",
+            "action": "droop",
+            "mood": "cross"
+          },
+          {
+            "who": "tara",
+            "place": "centre_right",
+            "action": "walk",
+            "mood": "smile",
+            "walk_to": "centre"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "It is stuck!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Gentle Tara bear walked over quietly to the string. She gently began to unknot the thread.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "idle",
+            "mood": "sad"
+          },
+          {
+            "who": "tara",
+            "place": "centre",
+            "action": "point",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "tara",
+            "text": "Let me help."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Knot by knot, Tara untangled the long string carefully while Bandu watched.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "point",
+            "mood": "smile"
+          },
+          {
+            "who": "tara",
+            "place": "centre",
+            "action": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "tara",
+            "text": "All done now!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Bandu looked at Tara and smiled. 'Thank you, Tara,' he whispered softly.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "wave",
+            "mood": "smile"
+          },
+          {
+            "who": "tara",
+            "place": "centre_right",
+            "action": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "bandu",
+            "text": "Thank you, Tara!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Together, Bandu and Tara held the string and flew the kite high into the sky.",
+        "chars": [
+          {
+            "who": "bandu",
+            "place": "centre_left",
+            "action": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "tara",
+            "place": "centre_right",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "tara",
+            "text": "Wheeee!"
+          }
+        ],
+        "sparkle": true
+      }
+    ],
+    "story_no": 14,
+    "moral": "being humble"
+  },
+  "cartoon": {
+    "title": "Bandu Shows Off",
+    "story_no": 14,
+    "cast": [
+      "bandu",
+      "tara"
+    ],
+    "scenes": [
+      {
+        "type": "title",
+        "bg": "park",
+        "dur": 3.0
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 11.04,
+        "text": "Bandu the monkey held a shiny red kite in the sunny park. He loved to chatter and show off his fast moves.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "hero",
+            "mood": "happy"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Look at my kite!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 9.72,
+        "text": "Bandu puffed his chest and hopped happily. He boasted, 'I am the best kite flyer in the whole park!'",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "bob"
+          }
+        ],
+        "say": [
+          {
+            "text": "I am the best!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 10.0,
+        "text": "Bandu tugged the string high and spun around in circles. 'Swish, swoosh, look at me!' he shouted happily.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "point",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "sway"
+          }
+        ],
+        "say": [
+          {
+            "text": "Swish, swoosh, look!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 9.18,
+        "text": "But as Bandu twirled faster and faster, the long string twisted into messy knots. Oops!",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "droop",
+            "mood": "surprised"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "walk",
+            "mood": "sad",
+            "from_x": 870,
+            "to_x": 770,
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "bob"
+          }
+        ],
+        "say": [
+          {
+            "text": "Oops! Oh no!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 6.48,
+        "text": "The red kite swooped down from above and landed softly on the ground.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "droop",
+            "mood": "cross"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "My kite fell!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 7.34,
+        "text": "Bandu looked at the fallen kite. He felt silly and very cross with himself.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "droop",
+            "mood": "cross"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "walk",
+            "mood": "smile",
+            "from_x": 870,
+            "to_x": 770,
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "It is stuck!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 8.91,
+        "text": "Gentle Tara bear walked over quietly to the string. She gently began to unknot the thread.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "idle",
+            "mood": "sad"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "point",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Let me help.",
+            "at": 0.3,
+            "who": "tara"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 7.55,
+        "text": "Knot by knot, Tara untangled the long string carefully while Bandu watched.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "point",
+            "mood": "smile"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "All done now!",
+            "at": 0.3,
+            "who": "tara"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 7.4,
+        "text": "Bandu looked at Tara and smiled. 'Thank you, Tara,' he whispered softly.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "wave",
+            "mood": "smile"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Thank you, Tara!",
+            "at": 0.3,
+            "who": "bandu"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 7.67,
+        "text": "Together, Bandu and Tara held the string and flew the kite high into the sky.",
+        "chars": [
+          {
+            "who": "bandu",
+            "x": 310,
+            "act": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "tara",
+            "x": 770,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Wheeee!",
+            "at": 0.3,
+            "who": "tara"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "moral",
+        "bg": "park",
+        "dur": 4.69,
+        "text": "Don't show off, help out!",
+        "question": "Does your little one love showing off new tricks?"
+      }
+    ]
+  }
+}

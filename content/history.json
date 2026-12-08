@@ -154,5 +154,16 @@
       "anya"
     ],
     "idea": "plant-friend"
+  },
+  {
+    "date": "2026-12-08",
+    "story_no": 16,
+    "title": "Bandu's Kind Words",
+    "moral": "using kind words",
+    "cast": [
+      "bandu",
+      "tara"
+    ],
+    "idea": "kind-words"
   }
 ]

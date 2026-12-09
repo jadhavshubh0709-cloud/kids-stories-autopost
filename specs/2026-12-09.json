@@ -1,0 +1,861 @@
+{
+  "story": {
+    "plan": {
+      "feeling": "impatience and wanting something right now",
+      "wish_or_worry": "Aarav wants to fly the kite right now, but forgets others are waiting",
+      "quirk": "bounces on his toes whenever he gets excited",
+      "turning_point": "Aarav sees shy little Anya waiting quietly at the back and steps aside for her",
+      "repeat_line": "Me first, me first!"
+    },
+    "title": "Whose Turn Is It?",
+    "cast": [
+      "aarav",
+      "anya",
+      "meera"
+    ],
+    "moral_line": "Wait for your turn!",
+    "question": "How do you help your child practice waiting for their turn?",
+    "music": "playful",
+    "caption": "Aarav wants to fly the kite right now! 🪁 But who has been waiting the longest?\n\nHow do you teach your little one to wait for their turn?\n\nA new story every day ✨ Follow @kahani.time.kids\n\n#kahani #parenting #takingturns #kidsstories #indianparents #toddlerlife #moralstories #kahanitimekids",
+    "scenes": [
+      {
+        "bg": "park",
+        "narration": "Meera ran into the park holding a bright kite, smiling with joy.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "place": "right",
+            "action": "wave",
+            "mood": "happy"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre",
+            "motion": "bob"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Look at my kite!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "The bright paper fluttered in the breeze, and everyone wanted a turn.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "point",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "place": "right",
+            "action": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "idle",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre",
+            "motion": "sway"
+          }
+        ],
+        "say": [
+          {
+            "who": "aarav",
+            "text": "I want a turn!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Aarav rushed right in front of Meera, bouncing eagerly on his toes.",
+        "chars": [
+          {
+            "who": "aarav",
+            "place": "right",
+            "action": "walk",
+            "mood": "happy",
+            "walk_to": "centre_right"
+          },
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "idle",
+            "mood": "happy"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "aarav",
+            "text": "Me first, me first!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Aarav reached out his hands, ready to grab the string right away.",
+        "chars": [
+          {
+            "who": "aarav",
+            "place": "centre_right",
+            "action": "point",
+            "mood": "happy"
+          },
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "aarav",
+            "text": "Give it to me!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Then Aarav stopped and noticed little Anya standing quietly at the back.",
+        "chars": [
+          {
+            "who": "aarav",
+            "place": "centre_right",
+            "action": "point",
+            "mood": "surprised"
+          },
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "aarav",
+            "text": "Wait a minute..."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Anya held her hands tight. She had been waiting the longest of all.",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "aarav",
+            "place": "centre_right",
+            "action": "idle",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "idle",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "anya",
+            "text": "I am still waiting."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Aarav took a step back and smiled warmly at little Anya.",
+        "chars": [
+          {
+            "who": "aarav",
+            "place": "centre_right",
+            "action": "walk",
+            "mood": "smile",
+            "walk_to": "right"
+          },
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "idle",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "aarav",
+            "text": "Anya, you go first!"
+          }
+        ],
+        "sparkle": true
+      },
+      {
+        "bg": "park",
+        "narration": "Meera handed the kite string to Anya with a big smile.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "walk",
+            "mood": "happy",
+            "walk_to": "centre_left"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "place": "right",
+            "action": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "ground_left",
+            "motion": "bob"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Here you go!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "Anya pulled the string, and the kite soared high into the blue sky!",
+        "chars": [
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "meera",
+            "place": "centre_left",
+            "action": "wave",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "place": "right",
+            "action": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "anya",
+            "text": "Look, it flies high!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "park",
+        "narration": "The kite danced in the clouds, and Aarav cheered loudest of all!",
+        "chars": [
+          {
+            "who": "aarav",
+            "place": "right",
+            "action": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "meera",
+            "place": "centre_left",
+            "action": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "anya",
+            "place": "left",
+            "action": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "place": "sky",
+            "motion": "float"
+          }
+        ],
+        "say": [
+          {
+            "who": "aarav",
+            "text": "Yay, go Anya!"
+          }
+        ],
+        "sparkle": true
+      }
+    ],
+    "story_no": 17,
+    "moral": "taking turns"
+  },
+  "cartoon": {
+    "title": "Whose Turn Is It?",
+    "story_no": 17,
+    "cast": [
+      "aarav",
+      "anya",
+      "meera"
+    ],
+    "scenes": [
+      {
+        "type": "title",
+        "bg": "park",
+        "dur": 3.0
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 6.81,
+        "text": "Meera ran into the park holding a bright kite, smiling with joy.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "bob"
+          }
+        ],
+        "say": [
+          {
+            "text": "Look at my kite!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 6.05,
+        "text": "The bright paper fluttered in the breeze, and everyone wanted a turn.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "idle",
+            "mood": "happy"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "point",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "sway"
+          }
+        ],
+        "say": [
+          {
+            "text": "I want a turn!",
+            "at": 0.3,
+            "who": "aarav"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 5.87,
+        "text": "Aarav rushed right in front of Meera, bouncing eagerly on his toes.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "idle",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "idle",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Me first, me first!",
+            "at": 0.3,
+            "who": "aarav"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 5.65,
+        "text": "Aarav reached out his hands, ready to grab the string right away.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "point",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Give it to me!",
+            "at": 0.3,
+            "who": "aarav"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 6.89,
+        "text": "Then Aarav stopped and noticed little Anya standing quietly at the back.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "point",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Wait a minute...",
+            "at": 0.3,
+            "who": "aarav"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 5.79,
+        "text": "Anya held her hands tight. She had been waiting the longest of all.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "droop",
+            "mood": "sad"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "idle",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "I am still waiting.",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 5.45,
+        "text": "Aarav took a step back and smiled warmly at little Anya.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "idle",
+            "mood": "surprised"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "idle",
+            "mood": "smile"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "bounce",
+            "mood": "smile"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Anya, you go first!",
+            "at": 0.3,
+            "who": "aarav"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 4.91,
+        "text": "Meera handed the kite string to Anya with a big smile.",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "bob"
+          }
+        ],
+        "say": [
+          {
+            "text": "Here you go!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 5.8,
+        "text": "Anya pulled the string, and the kite soared high into the blue sky!",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "jump",
+            "mood": "happy"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "wave",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Look, it flies high!",
+            "at": 0.3,
+            "who": "anya"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "park",
+        "dur": 5.96,
+        "text": "The kite danced in the clouds, and Aarav cheered loudest of all!",
+        "chars": [
+          {
+            "who": "anya",
+            "x": 205,
+            "act": "wave",
+            "mood": "happy"
+          },
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "bounce",
+            "mood": "happy"
+          },
+          {
+            "who": "aarav",
+            "x": 875,
+            "act": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "kite",
+            "x": 540,
+            "y": 640,
+            "layer": "back",
+            "anim": "float"
+          }
+        ],
+        "say": [
+          {
+            "text": "Yay, go Anya!",
+            "at": 0.3,
+            "who": "aarav"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "moral",
+        "bg": "park",
+        "dur": 4.58,
+        "text": "Wait for your turn!",
+        "question": "How do you help your child practice waiting for their turn?"
+      }
+    ]
+  }
+}

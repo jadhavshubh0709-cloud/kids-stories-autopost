@@ -1,0 +1,632 @@
+{
+  "story": {
+    "plan": {
+      "feeling": "flustered and sad about losing a favorite storybook in a messy room",
+      "wish_or_worry": "wants to bring her favorite storybook to school but cannot find it",
+      "quirk": "always hums a tiny tune when looking for lost items",
+      "turning_point": "chooses to clean her room and put every item back in its place",
+      "repeat_line": "Not here, not there!"
+    },
+    "title": "Where Is My Book?",
+    "cast": [
+      "meera"
+    ],
+    "moral_line": "A place for everything!",
+    "question": "Does your child ever lose things in a messy room?",
+    "music": "playful",
+    "caption": "Finding lost books in a messy room is so hard! 📚✨\n\nDoes your child ever lose their favourite toy in a messy room?\n\nA new story every day ✨ Follow @kahani.time.kids\n\n#moralstories #childrenbooks #parenting #indianparents #kidsstories #bedtimestories #cleanroom #kahanitimekids",
+    "scenes": [
+      {
+        "bg": "home",
+        "narration": "Meera loved her storybook more than anything. But her room was full of scattered toys and books!",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "ground_left"
+          },
+          {
+            "kind": "ball",
+            "place": "ground_right"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Story time soon!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Tomorrow was a school day, and Meera needed her storybook. But where was it hidden in the room?",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre_right",
+            "action": "point",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "ground_left"
+          },
+          {
+            "kind": "ball",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Where is it?"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Morning came quickly! Meera searched under her table and behind her toys to find her book.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre_left",
+            "action": "walk",
+            "mood": "cross",
+            "walk_to": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_centre"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Not here, not there!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Meera checked near the window and behind her ball, but the storybook was nowhere to be seen.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "left",
+            "action": "point",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_right"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Not here, not there!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Time was running out, and school was starting soon. Meera looked so sad in her messy room.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "I am late!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Meera had to leave for school without her storybook. She felt unhappy about her cluttered room.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "right",
+            "action": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "My messy room..."
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "That evening, Meera decided to clean her room. She picked up her ball and set it aside.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre_left",
+            "action": "walk",
+            "mood": "smile",
+            "walk_to": "centre"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "place": "ground_left"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "A place for all!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "Meera picked up her storybook from the floor and placed it neatly right on the table.",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Neat and clean!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "home",
+        "narration": "The next morning, sunbeams filled the room. Her storybook was right there on the table!",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre_right",
+            "action": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Found it easily!"
+          }
+        ],
+        "sparkle": false
+      },
+      {
+        "bg": "school",
+        "narration": "Meera happily walked to school with her storybook. She was the very first one in class!",
+        "chars": [
+          {
+            "who": "meera",
+            "place": "centre",
+            "action": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "place": "table"
+          }
+        ],
+        "say": [
+          {
+            "who": "meera",
+            "text": "Ready for class!"
+          }
+        ],
+        "sparkle": true
+      }
+    ],
+    "story_no": 19,
+    "moral": "keeping things clean"
+  },
+  "cartoon": {
+    "title": "Where Is My Book?",
+    "story_no": 19,
+    "cast": [
+      "meera"
+    ],
+    "scenes": [
+      {
+        "type": "title",
+        "bg": "park",
+        "dur": 3.0
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 11.48,
+        "text": "Meera loved her storybook more than anything. But her room was full of scattered toys and books!",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "bounce",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          },
+          {
+            "kind": "ball",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Story time soon!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 9.0,
+        "text": "Tomorrow was a school day, and Meera needed her storybook. But where was it hidden in the room?",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "point",
+            "mood": "surprised"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          },
+          {
+            "kind": "ball",
+            "x": 540,
+            "y": 1380,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Where is it?",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 9.58,
+        "text": "Morning came quickly! Meera searched under her table and behind her toys to find her book.",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "walk",
+            "mood": "cross",
+            "from_x": 820,
+            "to_x": 540,
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 540,
+            "y": 1380,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Not here, not there!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 8.96,
+        "text": "Meera checked near the window and behind her ball, but the storybook was nowhere to be seen.",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "point",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 930,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "Not here, not there!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 5.51,
+        "text": "Time was running out, and school was starting soon. Meera looked so sad in her messy room.",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "I am late!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 12.21,
+        "text": "Meera had to leave for school without her storybook. She felt unhappy about her cluttered room.",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "droop",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "My messy room...",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 6.76,
+        "text": "That evening, Meera decided to clean her room. She picked up her ball and set it aside.",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "walk",
+            "mood": "smile",
+            "from_x": 260,
+            "to_x": 540,
+            "face": "right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ball",
+            "x": 150,
+            "y": 1340,
+            "layer": "front"
+          }
+        ],
+        "say": [
+          {
+            "text": "A place for all!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 8.91,
+        "text": "Meera picked up her storybook from the floor and placed it neatly right on the table.",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Neat and clean!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "home",
+        "dur": 7.87,
+        "text": "The next morning, sunbeams filled the room. Her storybook was right there on the table!",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "jump",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Found it easily!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": false,
+        "lead": 0.3
+      },
+      {
+        "type": "story",
+        "bg": "school",
+        "dur": 7.86,
+        "text": "Meera happily walked to school with her storybook. She was the very first one in class!",
+        "chars": [
+          {
+            "who": "meera",
+            "x": 540,
+            "act": "hero",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "book",
+            "x": 540,
+            "y": 1160,
+            "layer": "back"
+          }
+        ],
+        "say": [
+          {
+            "text": "Ready for class!",
+            "at": 0.3,
+            "who": "meera"
+          }
+        ],
+        "sparkle": true,
+        "lead": 0.3
+      },
+      {
+        "type": "moral",
+        "bg": "park",
+        "dur": 4.76,
+        "text": "A place for everything!",
+        "question": "Does your child ever lose things in a messy room?"
+      }
+    ]
+  }
+}

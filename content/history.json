@@ -188,5 +188,15 @@
       "tara"
     ],
     "idea": "work-and-play"
+  },
+  {
+    "date": "2026-12-11",
+    "story_no": 19,
+    "title": "Where Is My Book?",
+    "moral": "keeping things clean",
+    "cast": [
+      "meera"
+    ],
+    "idea": "tidy-meera"
   }
 ]

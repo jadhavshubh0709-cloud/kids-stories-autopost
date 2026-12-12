@@ -198,5 +198,15 @@
       "meera"
     ],
     "idea": "tidy-meera"
+  },
+  {
+    "date": "2026-12-12",
+    "story_no": 20,
+    "title": "Chiku and the Little Bird",
+    "moral": "kindness comes back",
+    "cast": [
+      "chiku"
+    ],
+    "idea": "kindness-returns"
   }
 ]
